@@ -1,16 +1,19 @@
-## Hi there 👋
+# SamDeploy
 
-<!--
-**samdeploy-DevOps/samdeploy-DevOps** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Built it? We deploy it.**
 
-Here are some ideas to get you started:
+Fixed-cost application deployment for startups and agencies — server setup, domain, SSL, database and a clean handover, in any language, with an exact submission date agreed upfront.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Packages
+- **Basic — ₹3,000:** 1 app, 1 server, domain + SSL, go-live check, handover notes
+- **Standard — ₹4,999:** frontend + backend + database, Docker/Nginx, domain + SSL, 3 days' support
+- **Pro — ₹9,999:** AWS/VPS, Docker + CI/CD, database, backups, handover document, 7 days' support
+
+## How it works
+1. Free quick check of your app and server
+2. Fixed quote and exact date in writing
+3. 50% advance; temporary limited access
+4. Deployment and go-live testing
+5. Balance on go-live, handover note, access revoked
+
+Agencies: white-label deployment available under your name.
