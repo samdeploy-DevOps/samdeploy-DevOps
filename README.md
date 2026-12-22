@@ -17,3 +17,12 @@ Fixed-cost application deployment for startups and agencies — server setup, do
 5. Balance on go-live, handover note, access revoked
 
 Agencies: white-label deployment available under your name.
+
+## Live demos
+- Demo 1 (Basic): https://samdeploy-devops.github.io/demo-basic-landing/
+- Demo 2 (Standard): https://samdeploy-demo-standard.onrender.com
+- Demo 3 (Pro): https://samdeploy-demo-pro.onrender.com
+
+
+
+
